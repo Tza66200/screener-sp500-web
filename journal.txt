@@ -1,0 +1,44 @@
+[04:24:49] === Classement du jour ===
+[04:24:49] Composition actuelle : 503 titres (Wikipédia).
+[04:24:49] Cours : téléchargement de 504 titres depuis le 2009-10-28 (quelques minutes la première fois)…
+[04:24:53]   cours : 60/504 titres traités
+[04:24:58]   cours : 120/504 titres traités
+[04:25:03]   cours : 180/504 titres traités
+[04:25:08]   cours : 240/504 titres traités
+[04:25:13]   cours : 300/504 titres traités
+[04:25:18]   cours : 360/504 titres traités
+[04:25:23]   cours : 420/504 titres traités
+[04:25:27]   cours : 480/504 titres traités
+[04:25:30]   cours : 504/504 titres traités
+[04:25:31] Comptes SEC : 500 sociétés (environ 3 min la première fois, puis cache local)…
+[04:26:06]   comptes : 50/500 (35 s)
+[04:26:29]   comptes : 100/500 (57 s)
+[04:26:50]   comptes : 150/500 (78 s)
+[04:27:09]   comptes : 200/500 (98 s)
+[04:27:33]   comptes : 250/500 (122 s)
+[04:27:51]   comptes : 300/500 (140 s)
+[04:28:07]   comptes : 350/500 (155 s)
+[04:28:23]   comptes : 400/500 (171 s)
+[04:28:39]   comptes : 450/500 (188 s)
+[04:28:57]   comptes : 500/500 (205 s)
+[04:28:57] Comptes SEC : 500/500 sociétés exploitables.
+[04:28:57] Comptes SEC : 61 rapports récents absents de l'API XBRL de la SEC, lus directement sur EDGAR (40 sociétés).
+[04:28:57] Révisions d'analystes : 503 titres à interroger (2 à 5 minutes)…
+[04:29:22]   révisions : 100/503
+[04:29:48]   révisions : 200/503
+HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+[04:30:18]   révisions : 300/503
+[04:30:44]   révisions : 400/503
+[04:31:09]   révisions : 500/503
+[04:31:10] Capitalisation : 6 titres complétés via Yahoo (ARES, BRK-B, STZ, ERIE, HSY, V).
+[04:31:13] Classement du 2026-12-04 : ACHETER 38, GARDER 106, SURVEILLER 32, VENDRE 321, DONNÉES INSUFFISANTES 6 (384 s).
+[04:31:13]   Sans signal : AES (AES Corporation) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[04:31:13]   Sans signal : TECH (Bio-Techne) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[04:31:13]   Sans signal : FDXF (FedEx Freight) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente); Dette nette/EBITDA 4,1 (10 % les plus endettés du secteur); Free cash-flow négatif (cumul 3 ans ou 12 derniers mois); Accruals élevés (8,2 % de l'actif, 10 % les pires du secteur)
+[04:31:13]   Sans signal : HONA (Honeywell Aerospace) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[04:31:13]   Sans signal : SKYD (Skydance) : F-score mesurable sur 3 critères seulement (6 requis) : comptes XBRL incomplets; Volatilité 58 % (10 % les plus volatils de l'indice)
+[04:31:13]   Sans signal : VYLR (Vylor) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[04:31:13] Backtest : pas de recalcul (backtest du 2026-11-28 conservé).
+[04:31:13] Instantané enregistré : historique/2026/2026-12-04.csv
+[04:31:15] Site construit dans _site en 386 s : 503 titres, ACHETER 38, GARDER 106, SURVEILLER 32, VENDRE 321, DONNÉES INSUFFISANTES 6
+::notice title=Classement du 04/12/2026::ACHETER 38, GARDER 106, SURVEILLER 32, VENDRE 321, DONNÉES INSUFFISANTES 6. Backtest : backtest du 2026-11-28 conservé.
