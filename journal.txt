@@ -1,0 +1,42 @@
+[12:03:37] === Classement du jour ===
+[12:03:37] Composition actuelle : 503 titres (Wikipédia).
+[12:03:37] Cours : téléchargement de 504 titres depuis le 2009-10-28 (quelques minutes la première fois)…
+[12:03:42]   cours : 60/504 titres traités
+[12:03:47]   cours : 120/504 titres traités
+[12:03:53]   cours : 180/504 titres traités
+[12:04:00]   cours : 240/504 titres traités
+[12:04:07]   cours : 300/504 titres traités
+[12:04:13]   cours : 360/504 titres traités
+[12:04:20]   cours : 420/504 titres traités
+[12:04:26]   cours : 480/504 titres traités
+[12:04:30]   cours : 504/504 titres traités
+[12:04:31] Comptes SEC : 500 sociétés (environ 3 min la première fois, puis cache local)…
+[12:04:50]   comptes : 50/500 (19 s)
+[12:05:13]   comptes : 100/500 (42 s)
+[12:05:39]   comptes : 150/500 (68 s)
+[12:05:59]   comptes : 200/500 (88 s)
+[12:06:27]   comptes : 250/500 (116 s)
+[12:06:55]   comptes : 300/500 (144 s)
+[12:07:23]   comptes : 350/500 (171 s)
+[12:07:44]   comptes : 400/500 (193 s)
+[12:08:08]   comptes : 450/500 (216 s)
+[12:08:29]   comptes : 500/500 (237 s)
+[12:08:29] Comptes SEC : 500/500 sociétés exploitables.
+[12:08:29] Comptes SEC : 62 rapports récents absents de l'API XBRL de la SEC, lus directement sur EDGAR (41 sociétés).
+[12:08:29] Révisions d'analystes : 503 titres à interroger (2 à 5 minutes)…
+[12:08:56]   révisions : 100/503
+[12:09:22]   révisions : 200/503
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FOX"}}}
+[12:09:49]   révisions : 300/503
+[12:10:15]   révisions : 400/503
+[12:10:41]   révisions : 500/503
+[12:10:42] Capitalisation : 6 titres complétés via Yahoo (ARES, BRK-B, STZ, ERIE, HSY, V).
+[12:10:45] Classement du 2026-12-10 : ACHETER 38, GARDER 106, SURVEILLER 32, VENDRE 323, DONNÉES INSUFFISANTES 4 (428 s).
+[12:10:45]   Sans signal : FDXF (FedEx Freight) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente); Dette nette/EBITDA 4,1 (10 % les plus endettés du secteur); Free cash-flow négatif (cumul 3 ans ou 12 derniers mois); Accruals élevés (8,2 % de l'actif, 10 % les pires du secteur)
+[12:10:45]   Sans signal : HONA (Honeywell Aerospace) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[12:10:45]   Sans signal : SKYD (Skydance) : F-score mesurable sur 3 critères seulement (6 requis) : comptes XBRL incomplets; Volatilité 57 % (10 % les plus volatils de l'indice)
+[12:10:45]   Sans signal : VYLR (Vylor) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[12:10:45] Backtest : pas de recalcul (backtest du 2026-12-05 conservé).
+[12:10:45] Instantané enregistré : historique/2026/2026-12-10.csv
+[12:10:47] Site construit dans _site en 430 s : 503 titres, ACHETER 38, GARDER 106, SURVEILLER 32, VENDRE 323, DONNÉES INSUFFISANTES 4
+::notice title=Classement du 10/12/2026::ACHETER 38, GARDER 106, SURVEILLER 32, VENDRE 323, DONNÉES INSUFFISANTES 4. Backtest : backtest du 2026-12-05 conservé.
