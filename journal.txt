@@ -1,0 +1,73 @@
+[12:44:02] === Classement du jour ===
+[12:44:02] Cours : téléchargement de 504 titres depuis le 2009-10-28 (quelques minutes la première fois)…
+[12:44:06]   cours : 60/504 titres traités
+[12:44:11]   cours : 120/504 titres traités
+[12:44:16]   cours : 180/504 titres traités
+[12:44:20]   cours : 240/504 titres traités
+[12:44:25]   cours : 300/504 titres traités
+[12:44:30]   cours : 360/504 titres traités
+[12:44:35]   cours : 420/504 titres traités
+[12:44:40]   cours : 480/504 titres traités
+[12:44:42]   cours : 504/504 titres traités
+[12:44:44] Comptes SEC : 500 sociétés (environ 3 min la première fois, puis cache local)…
+[12:44:46]   comptes : 50/500 (3 s)
+[12:44:49]   comptes : 100/500 (5 s)
+[12:44:52]   comptes : 150/500 (8 s)
+[12:44:54]   comptes : 200/500 (11 s)
+[12:44:57]   comptes : 250/500 (13 s)
+[12:45:00]   comptes : 300/500 (16 s)
+[12:45:02]   comptes : 350/500 (19 s)
+[12:45:05]   comptes : 400/500 (21 s)
+[12:45:07]   comptes : 450/500 (24 s)
+[12:45:09]   comptes : 500/500 (25 s)
+[12:45:09] Comptes SEC : 500/500 sociétés exploitables.
+[12:45:09] Comptes SEC : 62 rapports récents absents de l'API XBRL de la SEC, lus directement sur EDGAR (41 sociétés).
+[12:45:09] Capitalisation : 6 titres complétés via Yahoo (ARES, BRK-B, STZ, ERIE, HSY, V).
+[12:45:12] Classement du 2026-12-18 : ACHETER 38, GARDER 105, SURVEILLER 32, VENDRE 324, DONNÉES INSUFFISANTES 4 (70 s).
+[12:45:12]   Sans signal : FDXF (FedEx Freight) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente); Dette nette/EBITDA 4,1 (10 % les plus endettés du secteur); Free cash-flow négatif (cumul 3 ans ou 12 derniers mois); Accruals élevés (8,2 % de l'actif, 10 % les pires du secteur)
+[12:45:12]   Sans signal : HONA (Honeywell Aerospace) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[12:45:12]   Sans signal : SKYD (Skydance) : F-score mesurable sur 3 critères seulement (6 requis) : comptes XBRL incomplets; Volatilité 58 % (10 % les plus volatils de l'indice)
+[12:45:12]   Sans signal : VYLR (Vylor) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[12:45:12] Backtest : recalcul (demandé).
+[12:45:12] Backtest 2011-01-01 → 2026-12-19 : 813 titres ont fait partie de l'indice.
+[12:45:12] Cours : 312 titres à compléter…
+[12:45:16]   cours : 60/312 titres traités
+[12:45:20]   cours : 120/312 titres traités
+[12:45:24]   cours : 180/312 titres traités
+[12:45:28]   cours : 240/312 titres traités
+[12:45:32]   cours : 300/312 titres traités
+[12:45:34]   cours : 312/312 titres traités
+[12:45:35] Cours : 650 titres disponibles, 166 sans données chez Yahoo (sociétés rachetées, en faillite ou ticker changé).
+[12:46:10] FRED indisponible (RuntimeError) : taux sans risque de Yahoo (^IRX) à la place.
+[12:46:10] Secteurs des anciens membres : 144 sociétés…
+[12:46:10] Comptes SEC : 621 sociétés (environ 4 min la première fois, puis cache local)…
+[12:46:17]   comptes : 50/621 (7 s)
+[12:46:23]   comptes : 100/621 (12 s)
+[12:46:31]   comptes : 150/621 (20 s)
+[12:46:38]   comptes : 200/621 (27 s)
+[12:46:49]   comptes : 250/621 (39 s)
+[12:46:56]   comptes : 300/621 (46 s)
+[12:47:03]   comptes : 350/621 (53 s)
+[12:47:08]   comptes : 400/621 (57 s)
+[12:47:15]   comptes : 450/621 (65 s)
+[12:47:22]   comptes : 500/621 (72 s)
+[12:47:28]   comptes : 550/621 (78 s)
+[12:47:37]   comptes : 600/621 (87 s)
+[12:47:39] Comptes SEC : 617/621 sociétés exploitables.
+[12:47:39] Comptes SEC : 69 rapports récents absents de l'API XBRL de la SEC, lus directement sur EDGAR (46 sociétés).
+[12:47:40] Calcul des facteurs de prix…
+[12:47:40] Simulation de 191 mois…
+[12:47:42]   2012-12-31 : 24/191 mois simulés
+[12:47:44]   2014-12-31 : 48/191 mois simulés
+[12:47:45]   2016-12-30 : 72/191 mois simulés
+[12:47:47]   2018-12-31 : 96/191 mois simulés
+[12:47:49]   2020-12-31 : 120/191 mois simulés
+[12:47:50]   2022-12-30 : 144/191 mois simulés
+[12:47:52]   2024-12-31 : 168/191 mois simulés
+[12:47:58] Backtest terminé en 2.8 min.
+[12:47:58]   Période complète : rendement annualisé Stratégie 11,8 %, S&P 500 (SPY) 13,5 %, Univers équipondéré 12,7 %, S&P 500 équipondéré (RSP) 11,7 % ; perte maximale Stratégie -34,7 %, S&P 500 (SPY) -33,7 %, Univers équipondéré -39,8 %, S&P 500 équipondéré (RSP) -39,0 %.
+[12:47:58]   Construction (2011-2018) : rendement annualisé Stratégie 13,2 %, S&P 500 (SPY) 11,0 %, Univers équipondéré 11,5 %, S&P 500 équipondéré (RSP) 10,1 % ; perte maximale Stratégie -16,8 %, S&P 500 (SPY) -19,3 %, Univers équipondéré -21,5 %, S&P 500 équipondéré (RSP) -22,9 %.
+[12:47:58]   Validation (2019-2026) : rendement annualisé Stratégie 10,5 %, S&P 500 (SPY) 16,0 %, Univers équipondéré 13,9 %, S&P 500 équipondéré (RSP) 13,2 % ; perte maximale Stratégie -34,7 %, S&P 500 (SPY) -33,7 %, Univers équipondéré -39,8 %, S&P 500 équipondéré (RSP) -39,0 %.
+[12:48:00] Instantané enregistré : historique/2026/2026-12-18.csv
+[12:48:01] Site construit dans _site en 240 s : 503 titres, ACHETER 38, GARDER 105, SURVEILLER 32, VENDRE 324, DONNÉES INSUFFISANTES 4
+::notice title=Classement du 18/12/2026::ACHETER 38, GARDER 105, SURVEILLER 32, VENDRE 324, DONNÉES INSUFFISANTES 4. Backtest : recalculé.
