@@ -1,0 +1,47 @@
+[14:01:05] === Classement du jour ===
+[14:01:05] Composition actuelle : 503 titres (Wikipédia).
+[14:01:05] Cours : téléchargement de 504 titres depuis le 2009-10-28 (quelques minutes la première fois)…
+[14:01:12]   cours : 60/504 titres traités
+[14:01:20]   cours : 120/504 titres traités
+[14:01:28]   cours : 180/504 titres traités
+[14:01:36]   cours : 240/504 titres traités
+[14:01:44]   cours : 300/504 titres traités
+[14:01:52]   cours : 360/504 titres traités
+[14:02:00]   cours : 420/504 titres traités
+[14:02:06]   cours : 480/504 titres traités
+[14:02:09]   cours : 504/504 titres traités
+[14:02:10] Comptes SEC : 500 sociétés (environ 3 min la première fois, puis cache local)…
+[14:02:14]   comptes : 50/500 (3 s)
+[14:02:17]   comptes : 100/500 (7 s)
+[14:02:20]   comptes : 150/500 (10 s)
+[14:02:23]   comptes : 200/500 (13 s)
+[14:02:27]   comptes : 250/500 (16 s)
+[14:02:30]   comptes : 300/500 (20 s)
+[14:02:33]   comptes : 350/500 (23 s)
+[14:02:37]   comptes : 400/500 (26 s)
+[14:02:39]   comptes : 450/500 (29 s)
+[14:02:41]   comptes : 500/500 (31 s)
+[14:02:41] Comptes SEC : 500/500 sociétés exploitables.
+[14:02:41] Comptes SEC : 62 rapports récents absents de l'API XBRL de la SEC, lus directement sur EDGAR (41 sociétés).
+[14:02:42] Capitalisation : 6 titres complétés via Yahoo (ARES, BRK-B, STZ, ERIE, HSY, V).
+[14:02:45] Classement du 2026-12-31 : ACHETER 39, GARDER 104, SURVEILLER 35, VENDRE 321, DONNÉES INSUFFISANTES 4 (101 s).
+[14:02:45]   Sans signal : FDXF (FedEx Freight) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente); Dette nette/EBITDA 4,1 (10 % les plus endettés du secteur); Free cash-flow négatif (cumul 3 ans ou 12 derniers mois); Accruals élevés (8,2 % de l'actif, 10 % les pires du secteur)
+[14:02:45]   Sans signal : HONA (Honeywell Aerospace) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[14:02:45]   Sans signal : SKYD (Skydance) : F-score mesurable sur 3 critères seulement (6 requis) : comptes XBRL incomplets; Volatilité 59 % (10 % les plus volatils de l'indice)
+[14:02:45]   Sans signal : VYLR (Vylor) : Moins de 200 séances de cours sur la dernière année (introduction en bourse ou scission récente)
+[14:02:45] Backtest : recalcul (demandé).
+Traceback (most recent call last):
+  File "/home/runner/work/screener-sp500-web/screener-sp500-web/site_web.py", line 606, in executer
+    bt = sc.lancer_backtest(cfg)
+  File "/home/runner/work/screener-sp500-web/screener-sp500-web/screener_sp500.py", line 2278, in lancer_backtest
+    hist = charger_historique(cfg)
+  File "/home/runner/work/screener-sp500-web/screener-sp500-web/screener_sp500.py", line 364, in charger_historique
+    texte = http_get(URL_GITHUB + FICHIER_HISTORIQUE, _ua_web(cfg)).text
+            ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/screener-sp500-web/screener-sp500-web/screener_sp500.py", line 234, in http_get
+    raise RuntimeError(f"HTTP {r.status_code} pour {url}")
+RuntimeError: HTTP 404 pour https://raw.githubusercontent.com/fja05680/sp500/master/S%26P%20500%20Historical%20Components%20%26%20Changes%20(Updated).csv
+[14:02:45] Instantané enregistré : historique/2026/2026-12-31.csv
+[14:02:48] Site construit dans _site en 104 s : 503 titres, ACHETER 39, GARDER 104, SURVEILLER 35, VENDRE 321, DONNÉES INSUFFISANTES 4
+::warning title=Avertissement::Le backtest n'a pas pu être recalculé (RuntimeError : HTTP 404 pour https://raw.githubusercontent.com/fja05680/sp500/master/S%2526P%2520500%2520Historical%2520Components%2520%2526%2520Changes%2520(Updated).csv) : le précédent reste affiché.
+::notice title=Classement du 31/12/2026::ACHETER 39, GARDER 104, SURVEILLER 35, VENDRE 321, DONNÉES INSUFFISANTES 4. Backtest : demandé.
